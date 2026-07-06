@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pivo — Expense Tracker</title>
+<link rel="stylesheet" href="tracker.css">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Your finance</div>
+    <h1>PIVO</h1>
+  </header>
+
+  <div class="summary">
+    <div class="summary-card balance">
+      <div class="label">Balance</div>
+      <div class="value" id="balanceValue">₦0</div>
+    </div>
+    <div class="summary-card income">
+      <div class="label">Income</div>
+      <div class="value" id="incomeValue">₦0</div>
+    </div>
+    <div class="summary-card expense">
+      <div class="label">Expenses</div>
+      <div class="value" id="expenseValue">₦0</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Add a transaction</h2>
+    <form id="txForm">
+      <div class="full type-toggle">
+        <button type="button" class="type-btn active" data-type="expense">Expense</button>
+        <button type="button" class="type-btn" data-type="income">Income</button>
+      </div>
+
+      <div class="full">
+        <label for="desc">Description</label>
+        <input type="text" id="desc" placeholder="Lunch, transport fare, salary..." required>
+      </div>
+
+      <div>
+        <label for="amount">Amount (₦)</label>
+        <input type="number" id="amount" placeholder="0" min="0" step="1" required>
+      </div>
+
+      <div>
+        <label for="category">Category</label>
+        <select id="category">
+          <option>Food</option>
+          <option>Transportation</option>
+          <option>Bills</option>
+          <option>Entertainment</option>
+          <option>Shopping</option>
+          <option>Income</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <button type="submit" class="submit-btn">Add transaction</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Spending by category</h2>
+    <div id="breakdown"></div>
+  </div>
+
+  <div class="card">
+    <h2>Recent transactions</h2>
+    <div class="tx-list" id="txList"></div>
+  </div>
+</div>
+
+<script src="tracker.js"></script>
+</body>
+</html>
