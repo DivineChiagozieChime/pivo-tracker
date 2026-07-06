@@ -1,4 +1,4 @@
-# Ledger — Expense Tracker
+# Pivo — Expense Tracker
 
 A single-page expense tracker built in plain HTML, CSS, and JavaScript — no frameworks or build step required.
 
@@ -8,11 +8,11 @@ A single-page expense tracker built in plain HTML, CSS, and JavaScript — no fr
 - Live balance, income, and expense summary
 - Spending breakdown by category (visual bar comparison)
 - Transaction history with delete support
-- Data persists in the browser via `localStorage` — refresh the page and everything is still there
+- Data persists in the browser via `localStorage` — refresh the page and everything still remains there
 
 ## Run it
 
-Just open `index.html` in a browser — no installation needed. To publish it, push this folder to GitHub and enable **GitHub Pages** in the repo settings (Settings → Pages → deploy from `main` branch).
+Open the `index.html` in a browser — no installation needed.
 
 ## Notes
 
