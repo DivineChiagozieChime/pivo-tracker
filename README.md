@@ -1,4 +1,3 @@
-<img width="1366" height="768" alt="Screenshot (328)" src="https://github.com/user-attachments/assets/665a1b2d-0ee2-4fb9-a57f-7ef5da0dac7d" />
 Pivo — A Simple Expense Tracker
 Pivo is a lightweight personal finance web app that lets you log income and expenses, see your balance update instantly, and understand where your money goes — no sign-up, no backend, just your browser.
 
@@ -50,3 +49,5 @@ Getting Started
 
 Clone or download the repo
 Open index.html in any browser — no installation is required
+
+<img width="1366" height="768" alt="Screenshot (328)" src="https://github.com/user-attachments/assets/529610a4-4152-4c1a-a051-58a2f3c9c973" />
